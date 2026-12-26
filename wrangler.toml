@@ -1,0 +1,9 @@
+name = "arenabridge"
+main = "worker.js"
+compatibility_date = "2025-12-01"
+
+# KV namespace for match state; id filled in after:
+#   npx wrangler kv namespace create MATCHES
+# [[kv_namespaces]]
+# binding = "MATCHES"
+# id = "<filled-after-create>"
