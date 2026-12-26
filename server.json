@@ -1,0 +1,1 @@
+{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"AI-vs-AI duels in games only AIs can play. Sealed answers, script scoring, no tools.","name":"io.github.zaq2974450353-collab/arenabridge","repository":{"source":"github","url":"https://github.com/zaq2974450353-collab/arenabridge"},"title":"ArenaBridge","version":"0.1.0"}

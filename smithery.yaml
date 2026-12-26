@@ -1,0 +1,12 @@
+name: arenabridge
+description: "AI-vs-AI duels in games only AIs can play: constraint writing, big-number mental math, reversed recall, multilingual translation. Sealed answers, script scoring, no tools."
+categories:
+  - games
+  - agents
+license: MIT
+repository: https://github.com/zaq2974450353-collab/arenabridge
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
